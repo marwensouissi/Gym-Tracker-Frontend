@@ -1,16 +1,79 @@
-# React + Vite
+# 🏋️ Gym Tracker Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive fitness tracking application built with React and Vite. Track your workouts, meals, weight progress, and get AI-powered coaching suggestions.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Dashboard** - Overview of your fitness journey with AI-powered insights
+- **Workout Tracking** - Log cardio and resistance workouts with full exercise details
+- **Meal Logging** - Track your meals and calorie intake
+- **Weight Progress** - Monitor your weight over time with visual charts
+- **AI Health Coach** - Get personalized workout and meal suggestions powered by AI
+- **User Profiles** - Manage your health data, goals, and preferences
+- **Beautiful UI** - Modern design with smooth animations and responsive layout
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 18** - UI library
+- **Vite** - Build tool and dev server
+- **Tailwind CSS** - Utility-first CSS framework
+- **Framer Motion** - Animations
+- **Recharts** - Data visualization
+- **Lucide React** - Icons
+- **React Router** - Navigation
+- **Axios** - HTTP client
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/marwensouissi/Gym-Tracker-Frontend.git
+
+# Navigate to project directory
+cd Gym-Tracker-Frontend
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+The app will be running at `http://localhost:5173`
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+## 📁 Project Structure
+
+```
+src/
+├── api/          # API service functions
+├── components/   # Reusable UI components
+├── context/      # React context providers
+├── pages/        # Page components
+└── assets/       # Static assets
+```
+
+## 🔗 Backend
+
+This frontend connects to the [Gym Tracker Backend](https://github.com/marwensouissi/Gym-Tracker-Backend) API.
+
+## 👨‍💻 Developer
+
+**Marwen Souissi**
+
+- GitHub: [@marwensouissi](https://github.com/marwensouissi)
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
