@@ -12,6 +12,44 @@ A modern, responsive fitness tracking application built with React and Vite. Tra
 - **User Profiles** - Manage your health data, goals, and preferences
 - **Beautiful UI** - Modern design with smooth animations and responsive layout
 
+## 📸 Screenshots
+
+### Landing Page
+Beautiful landing page with hero section and feature highlights.
+![Landing Page](screenshots/landing%20page.png)
+
+### Dashboard
+Your personal fitness command center with activity charts and AI suggestions.
+![Dashboard](screenshots/dashboard.png)
+
+### Workout Tracking
+Log and view your workout history with detailed exercise information.
+![Workouts](screenshots/workouts.png)
+
+### Log Workout Form
+Easy-to-use form for logging cardio and resistance workouts.
+![Workout Form](screenshots/workout%20form.png)
+
+### Meal Logging Form
+Track your meals with individual food items and calorie counts.
+![Meal Form](screenshots/meal%20form.png)
+
+### AI Assistant
+Get personalized workout and meal suggestions from your AI health coach.
+![AI Assistant](screenshots/ai%20assistant.png)
+
+### User Profile
+View and manage your personal health profile and goals.
+![Profile](screenshots/profile.png)
+
+### Edit Profile
+Update your health data, fitness goals, and preferences.
+![Edit Profile](screenshots/edit%20profile.png)
+
+### Weight Statistics
+Track your weight progress over time with visual charts.
+![Weight Stats](screenshots/weight%20stat.png)
+
 ## 🛠️ Tech Stack
 
 - **React 18** - UI library
